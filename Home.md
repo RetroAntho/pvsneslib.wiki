@@ -2,7 +2,7 @@
 
 You will find in this page detailed instructions to install PVSnesLib latest release on Windows or Linux (ubuntu or other debian distribution) environment.
 
-Before continuing, please keep in mind that PVsneslib works only on **32 bits** system for now.
+Before continuing, please keep in mind that PVsneslib works only on **32 bits** system for now. To avoid conflicts between versions, we recommend to install required dependencies in 32 bits when it is applicable (for msys and gcc).
 
 To follow this guide, you will need :
 
@@ -29,13 +29,18 @@ As you have probably a package management tool installed, it is more easy to do 
 ## MSYS (step required for Windows only)
 
 PVsneslib need application to run scripts and makefiles like you do on Linux environments.
-If you work on Linux, please ignore this step but on Windows, you will need a tool to do it : MSYS
+If you work on Linux, please ignore this step but on Windows, you will need a tool to do it : MSYS.
+You can download it from [portabledev.com](https://www.portabledev.com/wp-content/files/msys-1.0.17.exe) (the official Alekmaul’s website, developer of the library) or you can find newest version easily on internet.
+
+You can install it everywhere on your computer but the path need to be added in the **PATH** environment variable to works correctly with PVSneslib.
 
 Other tools as **git bash** or **cygwin** are not compatible for now.
 
 ## GCC
 
+### On Windows
 
+### On Linux
 
 
 ## Python 3
@@ -50,6 +55,8 @@ As explained before, i will show the command line using apt-get tool.
 You just need to run :
 `sudo apt install python3`
 
+### Check that it works!
+
 Python is used to optimize the code produced, it needs to be added in your path and accessible directly from the python command. If the command `python --version` does not work on your computer, you will have issues while using the script in PVsneslib.
 
 Please note that the code is still compatible with Python 2 but we do not recommend to use this old version.
@@ -57,7 +64,7 @@ Please note that the code is still compatible with Python 2 but we do not recomm
 
 ## Text editor
 
-Any text editor will allow you to write your code but you will need to use a terminal beside to execute the make commands to build your project.
+Any text editor will allow you to write your code but you will need to use a terminal beside to execute the `make` commands to build your project.
 
 For convenience reasons, we recommend to use Visual Studio Code which is cross platform. To do it, you can follow this wiki page.
 
@@ -95,7 +102,7 @@ Depending your distribution, you have different ways to create this variable.
 ## It is ready !
 
 
-Now everything is installed correctly, you can validate that it works correctly by compiling the hello world sample. Just go under your installation path, snes-eamples>hello_world and run the make command.
+Now everything is installed correctly, you can validate that it works correctly by compiling the hello world sample. Just go under your installation path, snes-examples>hello_world and run the `make` command.
 
 
-If you encounter an issue or for any remark, please join us on Discord !
+If you encounter an issue or for any remarks, please join us on Discord !
