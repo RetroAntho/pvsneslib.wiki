@@ -12,26 +12,26 @@ and these required dependencies
 
 - msys _if you are on Windows environment_
 - GCC for some tools
-- python 3
-- text editor
-- emulator to test the roms
+- python 3 to optimize code
+- a text editor to write your code
+- an emulator to test the roms
 
 All other required dependencies to use it are provided in the archive to download.
 If you want to go further and build the latest version from sources, you can follow [this page](https://github.com/alekmaul/pvsneslib/wiki/Compiling-from-sources) which explain how to do it.
 
-As PVsneslib works on different operating system, it is hard to cover all cases, specifically on Linux which have a lot of differences.
+As PVSneslib works on different operating system, it is hard to cover all cases, specifically on Linux which have a lot of differences.
 As you have probably a package management tool installed, it is more easy to do it from command line and i will provide some instructions using the **apt-get** tool which download packages from APT repository.
-### Feel free to adapt it for your version !
+**Feel free to adapt it for your version !**
 
 
 ## Required dependencies
 
 ## MSYS (step required for Windows only)
 
-PVsneslib need application to run scripts and makefiles like on Linux environments.
-If you are on Linux environment, you can ignore this step but on Windows, you will need a tool to do it : MSYS
+PVsneslib need application to run scripts and makefiles like you do on Linux environments.
+If you work on Linux, please ignore this step but on Windows, you will need a tool to do it : MSYS
 
-Other tools as git bash or cygwin are not compatible for now.
+Other tools as **git bash** or **cygwin** are not compatible for now.
 
 ## GCC
 
